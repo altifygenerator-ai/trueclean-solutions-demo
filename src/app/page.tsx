@@ -17,7 +17,7 @@ import { sitePhone, sitePhoneHref, siteUrl } from "@/lib/site";
 
 const homeTitle = "Pressure Washing & Property Care in Lyons, GA | TrueClean";
 const homeDescription =
-  "TrueClean Solutions provides pressure washing, exterior cleaning, equipment cleaning, minor repairs and property care in Lyons, Vidalia and Toombs County, GA.";
+  "See before-and-after photos from TrueClean Solutions. Request pressure washing or equipment cleaning in Lyons, Vidalia and Toombs County, Georgia.";
 
 export const metadata: Metadata = {
   title: { absolute: homeTitle },
